@@ -6,7 +6,7 @@ At present, there are two ways to obtain enhancr: through Patreon builds or by b
 
 To begin, you will need to download the installer from Mafiosnik's Patreon page. The installer should look something like this:
 
-![](http://bubblemint.cumz.one/7vM485Y.png)
+![](http://bubblemint.cumz.one/8bAqC2G.png)
 
 Upon opening the installer, you should be greeted by a window similar to this one:
 
