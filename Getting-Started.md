@@ -21,3 +21,18 @@ Please note that, as stated in the text within the installer, enhancr should not
 Once you are satisfied with the options you have selected, you can proceed to the next page by clicking on the "Next" button. This will then proceed to download the necessary files required for enhancr from the enhancr servers, as well as set the necessary registry keys so that enhancr is recognised as a proper program.
 
 ![](http://bubblemint.cumz.one/6prQU2R.png)
+
+Assuming the installation did not fail - you should be greated by this final screen:
+
+![](http://bubblemint.cumz.one/98srYrE.png)
+
+Choose whatever options you please then click on the "Finish" button. Congratulations, you have successfully installed enhancr!
+
+***
+
+If you are unable to access this page, it is likely that the installation has failed. Some potential troubleshooting steps include:
+
+- verifying that you have sufficient storage space on your device
+- ensuring that you have not installed enhancr to a folder that requires elevated permissions
+
+If these steps do not resolve the issue, try running the installer again. This in practise has helped resolve most problems.
