@@ -1,4 +1,4 @@
-# Getting Started
+# Getting Started - Installer
 
 At present, there are two ways to obtain enhancr: through Patreon builds or by building it from the source code. Please note that we do not provide support for those who choose to build enhancr from the source code. Therefore, this Wiki will assume that you already have a version of enhancr that comes with an installer.
 
