@@ -1,5 +1,3 @@
-# Using enhancr: Settings
-
 Settings are crucial to the user experience of enhancr, as they provide various options that can significantly affect your experience.
 
 ## Page 1
