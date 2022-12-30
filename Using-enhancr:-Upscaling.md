@@ -1,5 +1,3 @@
-# Using enhancr: Upscaling
-
 Upon opening the upscaling tab, you will notice that it bears a resemblance to the other tabs, with a significant amount of overlapping content. This is because it is assumed that you have not yet read the other pages. The upscaling tab is located between the interpolation and restoration tabs.
 
 ![](https://mafiosnik.needsmental.help/se1iqZ1Wjv.png?key=mX94UlfyCA1dRT)
