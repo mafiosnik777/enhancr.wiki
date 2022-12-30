@@ -38,9 +38,9 @@ Page 4 includes settings related to encoding, trimming, APUs, and scene change s
 
 In the Encoding settings, you can enable hardware encoding, which utilizes the encoders on your GPU to encode the videos rather than your CPU. This increases speed but may decrease quality and encode efficiency.
 
-The Trim settings allow you to toggle precision trimming. When this option is disabled, your video is cut at keyframes rather than the exact timestamp you specify. With it enabled, you can cut precisely.
+The Trim settings allow you to toggle precision trimming. When this option is disabled, your video is cut at keyframes rather than the exact timestamp you specify. With it enabled, you can cut precisely. **Be aware that by enabling this your video will get re-encoded.**
 
-The option below allows you to show engines that may not be supported by your system. This is a workaround for people with APUs who cannot access all of the engines, even though they have Nvidia cards.
+The option below allows you to show engines that may not be supported by your system. This is also a workaround for a bug that people with APUs may encounter, who cannot access all of the engines, even though they have Nvidia cards.
 
 In the Sensitivity settings, you can adjust the threshold for scene detect. A lower threshold will result in more false positives, potentially making your video look stuttery, while increasing the threshold reduces false positives, but may also result in fewer scenes being detected and potentially more areas where scenes are not detected. The toggle allows you to override the default value set by enhancr.
 
