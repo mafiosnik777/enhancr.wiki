@@ -51,7 +51,7 @@ Page 5 includes options for custom Real-ESRGAN models and some enhancr-related o
 
 enhancr has the ability to use custom models for Real-ESRGAN/ESRGAN as long as they are in the .onnx format. At this time, enhancr does not automatically convert .pth files to .onnx, so you will need to use [chaiNNer](https://github.com/chaiNNer-org/chaiNNer) to convert them until an update is released. Use the dropdown to choose models, toggle the option to enable the use of the selected model, and use the "Open custom models folder" button to store your custom models.
 
-You can change the cache location directly below this section. Enhancr caches files in a separate directory before they are moved to the output directory, which simplifies processing on multiple systems. You may want to change the cache location if your main drive is running low on space, for example.
+You can change the cache location directly below this section. enhancr caches files in a separate directory before they are moved to the output directory, which simplifies processing on multiple systems. You may want to change the cache location if your main drive is running low on space, for example.
 
 Do not use system python instead of the packaged python unless you know what you are doing.
 
