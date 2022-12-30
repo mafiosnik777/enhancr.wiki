@@ -1,5 +1,3 @@
-# Getting Started: Projects
-
 Unlike other GUI's designed for interfacing with AI, enhancr utilizes a project-based approach for organizing and managing various tasks.
 
 Project files, with the extension '.enhncr', are necessary in enhancr and cannot be avoided. While one project file is often sufficient for completing quick tasks, they are used to save the state of your workspace, including FFmpeg commands, input files and output locations. This allows you to easily resume work on a project at a later time.
