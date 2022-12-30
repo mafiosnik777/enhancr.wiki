@@ -1,5 +1,3 @@
-# Using enhancr: Restoration
-
 Upon opening the restoration tab, you will notice that it bears a resemblance to the other tabs, with a significant amount of overlapping content. This is because it is assumed that you have not yet read the other pages. The restoration tab is located below the upscaling tab.
 
 ![](https://mafiosnik.needsmental.help/RRjPVfXTJk.png?key=9zadPPxiCcbRwJ)
