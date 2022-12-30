@@ -1,5 +1,3 @@
-# Using enhancr: Interpolation
-
 Upon opening your project for the first time, you will be greeted by the elegant workspace provided by enhancr. By default, the program will launch on the interpolation tab as it is the first tab within the GUI. This is followed by the upscaling and restoration tabs.
 
 ![](https://mafiosnik.needsmental.help/f1AfTaEmJQ.png?key=vXegngjGbeiA9X)
