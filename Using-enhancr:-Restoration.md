@@ -51,4 +51,4 @@ This dropdown allows you to choose the model used by the restoration engine in u
 
 ***
 ## _E N H A N C E_
-In addition to a few additional settings that can be accessed from the settings page (note: the corresponding wiki page is currently a work in progress), you may add a video to the queue by clicking on the designated button. If you wish to add multiple videos to the queue, simply repeat the same steps for each video. Once you are satisfied with the contents of your queue, click the "Enhance video(s)" button to initiate processing.
+In addition to a few additional settings that can be accessed from the [settings page](https://github.com/mafiosnik777/enhancr/wiki/Using-enhancr:-Settings), you may add a video to the queue by clicking on the designated button. If you wish to add multiple videos to the queue, simply repeat the same steps for each video. Once you are satisfied with the contents of your queue, click the "Enhance video(s)" button to initiate processing.
