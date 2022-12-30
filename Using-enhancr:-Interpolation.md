@@ -27,6 +27,8 @@ For those who are comfortable with editing the encoding parameters, it is worth 
 
 This dropdown menu allows to select which container you would like your output video to use. Default should be .mkv as it supports most codecs, however if you need to use another one then feel free to change it.
 
+![](https://mafiosnik.needsmental.help/4AcUTepvew.png?key=uAzfKiuR4ZyxJ2)
+
 ### For those who may be unfamiliar with video containers, here is a brief explanation:
 
 A video container, also known as a wrapper or file format, is a type of file that contains both audio and video data, as well as metadata such as subtitles and other information. The video container acts as a "wrapper" around the video and audio content, similar to how a container would hold and protect items being transported.
@@ -34,3 +36,27 @@ A video container, also known as a wrapper or file format, is a type of file tha
 Just as there are different types of containers for transporting different types of items (e.g. a cardboard box for fragile items, a suitcase for clothing), there are also different types of video containers for storing and transporting different types of video and audio content. Some common examples of video containers include MP4, MOV, WEBM and MKV. Each container has its own set of features and limitations, and is often associated with specific types of video and audio codecs (compression and decompression algorithms).
 
 In most cases, the MKV container will suffice, as it supports a wide range of codecs and is unlikely to cause errors when it comes to outputs. However, if you need to share a video file online, such as by embedding it in a Discord message, you may need to use a container like MP4 or WEBM. Be sure to use codecs that are compatible with these containers and the platform on which you will be hosting the video.
+
+## Engine
+
+This is where Enhancr really shines, offering a range of engines for you to choose from, including CAIN and RIFE. You may notice that each engine has different labels, such as NCNN and TensorRT.
+
+![](https://mafiosnik.needsmental.help/WYtd4hgcy3.png?key=S5FalVRbIWAPgq)
+
+In short, NCNN is compatible with all graphics cards, while TensorRT is only compatible with Nvidia cards. However, TensorRT has the advantage of allowing you to create custom profiles for your specific graphics card, which can significantly increase inference time. However, creating a custom profile does require some initial training time to generate an engine file. It's also worth noting that certain engines using TensorRT may require you to train separate engine files for specific resolutions, as they do not support dynamic shapes. While this process is only required once for each resolution, it is worth considering when deciding which engine to use.
+
+## Model
+
+This dropdown allows you to choose the model used by the interpolation AI. However there is no definitive "best" model, so feel free to try them out and see which ones work best for you.
+
+### If you do not know what a model is:
+
+A model is a representation of a process or system that has been learned from data. A model is used to make predictions or decisions based on new, unseen data.
+
+To train a model for video frame interpolation, a large dataset of videos with known intermediate frames is used to teach the model how to generate new frames that match the content and motion of the existing ones. The model is then fine-tuned and tested on additional data to ensure that it is able to generate high-quality intermediate frames.
+
+Every model is trained with different data and parameters, hence each model has different strenghts and weaknesses.
+
+***
+## _E N H A N C E_
+In addition to a few additional settings that can be accessed from the settings page (note: the corresponding wiki page is currently a work in progress), you may add a video to the queue by clicking on the designated button. If you wish to add multiple videos to the queue, simply repeat the same steps for each video. Once you are satisfied with the contents of your queue, click the "Enhance video(s)" button to initiate processing.
