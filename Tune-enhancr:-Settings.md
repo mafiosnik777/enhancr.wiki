@@ -5,6 +5,7 @@ Settings are crucial to the user experience of enhancr, as they provide various 
 ## Page 1
 
 Page 1 contains UI customization options and information about your system. On this page, you can change the accent color of the UI, disable blur, enable preview, and enable Discord Rich Presence integration.
+
 ![](https://mafiosnik.needsmental.help/4H5EEx9v25.png?key=B4T4ySnQT9jHyN)
 
 ## Page 2
