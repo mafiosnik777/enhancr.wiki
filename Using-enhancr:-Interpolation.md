@@ -43,7 +43,7 @@ This is where Enhancr really shines, offering a range of engines for you to choo
 
 ![](https://mafiosnik.needsmental.help/WYtd4hgcy3.png?key=S5FalVRbIWAPgq)
 
-In short, NCNN is compatible with all graphics cards, while TensorRT is only compatible with Nvidia cards. However, TensorRT has the advantage of allowing you to create custom profiles for your specific graphics card, which can significantly increase inference time. However, creating a custom profile does require some initial training time to generate an engine file. It's also worth noting that certain engines using TensorRT may require you to train separate engine files for specific resolutions, as they do not support dynamic shapes. While this process is only required once for each resolution, it is worth considering when deciding which engine to use.
+In short, NCNN is compatible with all graphics cards, while TensorRT is only compatible with Nvidia cards. However, TensorRT has the advantage of allowing you to generaate an engine file for your specific graphics card, which significantly speeds up AI processes. However, it does require some initial training time to generate an engine file. It's also worth noting that certain engines using TensorRT may require you to train separate engine files for specific resolutions, as they do not support dynamic shapes. While this process is only required once for each resolution, it is worth considering when deciding which engine to use.
 
 ## Model
 
