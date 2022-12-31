@@ -9,4 +9,5 @@ Welcome to the enhancr wiki! Here you will find all the information you need on 
 * [Using enhancr: Upscaling](https://github.com/mafiosnik777/enhancr/wiki/Using-enhancr:-Upscaling)
 * [Using enhancr: Restoration](https://github.com/mafiosnik777/enhancr/wiki/Using-enhancr:-Restoration)
 * [Tune enhancr: Settings](https://github.com/mafiosnik777/enhancr/wiki/Tune-enhancr:-Settings)
+* [Troubleshooting and FAQ](https://github.com/mafiosnik777/enhancr/wiki/Troubleshooting-and-FAQ)
 
