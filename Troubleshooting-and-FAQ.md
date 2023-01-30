@@ -13,3 +13,7 @@ Either lower concurrent streams in settings or set up tiling in combination with
 >I get "Python exception: operator (): no valid optimization profile found"
 
 This means that shapes are not fitting, make sure you are using custom shapes in settings if you go over 1080p input or use correct tiling settings if you use tiling.
+
+> "No attribute with the name lsmas exists" with SVP installed
+
+Simply uninstall SVP, I currently have no idea what they are doing to cause this interference. Regardless, it has been proven multiple times in the past that this solves it, if you didn't mess with enhancr's files before.
