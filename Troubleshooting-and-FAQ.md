@@ -4,7 +4,7 @@ This is a workaround to make CAIN work on TensorRT inference. It doesn't support
 
 >Where can I get custom upscaling models?
 
-I can't include most models in enhancr because of Licensing. Custom models can be obtained [here](https://upscale.wiki/wiki/Model_Database) and loaded inside the models tab.
+I can't include most models in enhancr because of Licensing. Custom models can be obtained [here](https://openmodeldb.info/) and loaded inside the models tab.
 
 >I'm running out of memory when trying to run a TensorRT inference, what should I do?
 
