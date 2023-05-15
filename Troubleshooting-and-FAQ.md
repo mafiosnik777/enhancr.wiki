@@ -18,7 +18,7 @@ This means that shapes are not fitting, make sure you are using custom shapes in
 
 If you are upscaling, take note that the NVENC encoder has a resolution limit of 4096x4096 for h264_nvenc and 8192x8192 for h265_nvenc/av1_nvenc. If the output exceeds this you will encounter this message. 
 
-Take into consideration to use software encoding instead of hardware encoding, due to encoding on hardware looking worse by a lot and also because of way larger file sizes over software encoding.
+Take into consideration to use software encoding instead of hardware encoding, due to encodes made on hardware looking worse by a lot and way larger file sizes over software encoding.
 
 Furthermore this can happen when there are simply not enough NVENC Streams available, because other applications take them up, or when your GPU doesn't support NVENC. 
 Enhancr encodes Preview on hardware by default now, so if you still encounter any issues even with disabled hardware encoding, please disable Preview in the settings.
